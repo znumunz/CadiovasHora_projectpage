@@ -8,7 +8,7 @@ DOCS_DIR = os.path.join(BASE_DIR, "docs")
 app = Flask(__name__, static_folder=DOCS_DIR, static_url_path="")
 
 
-@app.route("/")
+@app.route("/CadiovasHora")
 def index():
     return send_from_directory(DOCS_DIR, "index.html")
 
