@@ -1,134 +1,173 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GeoVizion Monitor - Drought & Vegetation DSS</title>
+    <title>CardiovasHora - AI Platform for 10-Year Cardiovascular Death Risk Prediction</title>
+    <meta name="description" content="แพลตฟอร์มปัญญาประดิษฐ์พยากรณ์ความเสี่ยงการเสียชีวิตจากโรคหัวใจและหลอดเลือดภายใน 10 ปี ด้วยสาร Trimethylamine-N oxide (TMAO) ในเลือด (คาดิโอวาส โหรา)">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Sarabun:wght@300;400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
     <nav>
         <div class="logo">
-            <i class="fas fa-satellite-dish"></i> GeoVizion Monitor
+            <i class="fas fa-heartbeat"></i> CardiovasHora
         </div>
         <ul>
             <li><a href="#home">Home</a></li>
-            <li><a href="#abstract">Abstract</a></li>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#highlights">Highlights</a></li>
             <li><a href="#workflow">Workflow</a></li>
+            <li><a href="#awards">Awards</a></li>
             <li><a href="#team">Team</a></li>
-            <li><a href="https://geovizion.kku.ac.th" class="btn-nav" target="_blank" rel="noopener noreferrer">Launch App</a></li>
+            <li><a href="project-paper.pdf" class="btn-nav" target="_blank">Project Paper</a></li>
         </ul>
     </nav>
 
     <header id="home">
         <div class="header-overlay">
             <div class="header-content">
-                <span class="tag">SIDS Project | Statistical Data Analysis</span>
-                
-                <h1>Development of a Decision Support System<br>for Assessing Drought and Vegetation Health</h1>
-                <h2 class="sub-title">at the Sub-district Level in Khon Kaen and Neighboring Provinces<br>Using Remote Sensing Technology</h2>
-                
+                <span class="tag">Statistics, Faculty of Science | Khon Kaen University</span>
+
+                <h1>
+                    <span class="title-line"><span class="nw">แพลตฟอร์มปัญญาประดิษฐ์</span><wbr><span class="nw">พยากรณ์ความเสี่ยงการเสียชีวิต</span><wbr><span class="nw">จากโรคหัวใจและหลอดเลือด</span><wbr><span class="nw">ภายใน 10 ปี</span></span>
+                    <span class="title-line"><span class="nw">ด้วยสาร Trimethylamine-N oxide (TMAO)</span><wbr><span class="nw">&nbsp;ในเลือด</span><wbr><span class="nw">&nbsp;(คาดิโอวาส โหรา)</span></span>
+                </h1>
+
                 <div class="divider"></div>
 
-                <p class="th-title">
-                    โครงการ: การพัฒนาระบบสนับสนุนการตัดสินใจเพื่อประเมินภัยแล้งและความสมบูรณ์ของพืชพรรณ<br>
-                    ในระดับตำบล ในพื้นที่ขอนแก่นและจังหวัดใกล้เคียง ด้วยเทคโนโลยีการสำรวจระยะไกล
+                <p class="en-title">
+                    An Artificial Intelligence Platform for Predicting the Risk of Death within 10 Years from Cardiovascular Diseases (CardiovasHora)
                 </p>
-                
+
                 <div class="cta-group">
-                    <a href="#abstract" class="btn btn-outline">Read Abstract</a>
-                    <a href="https://geovizion.kku.ac.th" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                        <i class="fas fa-chart-line"></i> Go to Dashboard
+                    <a href="#introduction" class="btn btn-outline">อ่านบทนำ</a>
+                    <a href="project-paper.pdf" class="btn btn-primary" target="_blank">
+                        <i class="far fa-file-pdf"></i> Project Paper
                     </a>
                 </div>
             </div>
         </div>
     </header>
 
-    <section id="abstract" class="container">
+    <section id="stats" class="stats-band">
+        <div class="stats-grid">
+            <div class="stat">
+                <span class="stat-num">20.5 <small>ล้านคน</small></span>
+                <span class="stat-label">ผู้เสียชีวิตจาก CVD ทั่วโลกต่อปี<br><em>(World Heart Federation, 2023)</em></span>
+            </div>
+            <div class="stat">
+                <span class="stat-num">2.6 <small>แสนคน</small></span>
+                <span class="stat-label">ผู้ป่วย CVD สะสมในประเทศไทย<br><em>(Health Data Center, HDC)</em></span>
+            </div>
+            <div class="stat">
+                <span class="stat-num">1 <small>ใน</small> 5</span>
+                <span class="stat-label">เป็นการเสียชีวิตก่อนวัยอันควร<br>ที่ป้องกันได้</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="introduction" class="container">
         <div class="section-header">
-            <h2>Abstract</h2>
+            <h2>บทนำ</h2>
             <div class="divider"></div>
         </div>
         <div class="abstract-box">
             <p>
-                Northeastern Thailand is a region highly vulnerable to natural disasters, particularly drought, which severely affects the economy and the quality of life of local communities. The impacts are especially pronounced in the agricultural sector, which relies heavily on rainfall. Khon Kaen Province and its surrounding areas represent a strategically important region in Northeastern Thailand in terms of economic activities, transportation networks, and agricultural production. Moreover, the physical and environmental characteristics of this area—such as extensive agricultural land, rainfed farming systems, and frequent drought occurrences—closely reflect the overall conditions of the region, making it an appropriate representative area for spatial drought assessment and analysis.
+                โรคหัวใจและหลอดเลือด (Cardiovascular Disease; CVD) ยังคงเป็นสาเหตุการเสียชีวิตอันดับหนึ่งของโลก มีผู้เสียชีวิตปีละ 20.5 ล้านคน และ 1 ใน 5 เป็นการเสียชีวิตก่อนวัยอันควรที่ป้องกันได้ สำหรับประเทศไทยมีผู้ป่วยสะสมกว่า 2.6 แสนคนและเพิ่มขึ้นทุกปี ปัจจัยเสี่ยงหลัก ได้แก่ ความดันโลหิตสูง เบาหวาน ไขมันในเลือดสูง ภาวะอ้วน และการสูบบุหรี่
             </p>
             <p>
-                Traditionally, drought monitoring in Thailand has relied primarily on ground-based observation stations, including rainfall, temperature, soil properties, and humidity measurements. However, such approaches are constrained by limited spatial coverage, low temporal resolution, and high resource requirements. In contrast, remote sensing technology, in combination with Geographic Information Systems (GIS), offers significant advantages for large-scale and continuous environmental monitoring. Satellite-derived indicators such as the Normalized Difference Vegetation Index (NDVI), Land Surface Temperature (LST), soil moisture, rainfall, and fire occurrence provide valuable insights into drought conditions and vegetation health across broad spatial and temporal scales.
+                สมาพันธ์หัวใจโลกระบุว่าร้อยละ 80 ของโรคหัวใจและหลอดเลือดป้องกันได้ด้วยการปรับพฤติกรรมสุขภาพ จึงต้องประเมินความเสี่ยงล่วงหน้า ปัจจุบันไทยใช้ Thai CV Risk Score ซึ่งพัฒนาจากการศึกษา EGAT Study ประเมินความเสี่ยง 10 ปีจากตัวแปรพื้นฐาน เช่น อายุ เพศ การสูบบุหรี่ เบาหวาน และความดันโลหิต แต่ยังไม่รวมตัวบ่งชี้ชีวภาพใหม่ ทำให้จำแนกผู้ป่วยกลุ่มเสี่ยงปานกลาง (ร้อยละ 10–20) ได้ยาก และยังไม่มีระบบช่วยแพทย์สืบค้นงานวิจัย
             </p>
+            <h3 class="box-title"><i class="fas fa-dna"></i> TMAO กับโรคหัวใจและหลอดเลือด</h3>
             <p>
-                Despite the high accuracy of remote sensing data, their technical complexity often limits their direct application in policy-level decision-making. To address this challenge, this study aims to integrate remote sensing and GIS techniques to develop a web-based Decision Support System (DSS) for monitoring drought conditions and assessing vegetation health at the sub-district level. The system analyzes key environmental variables, including soil moisture, NDVI, LST, fire count, and rainfall, and presents the results through interactive dashboards and spatial visualizations.
+                TMAO เป็นตัวบ่งชี้ชีวภาพชนิดใหม่ที่มีงานวิจัยยืนยันว่าสัมพันธ์กับโรคหัวใจและหลอดเลือด เกิดจากจุลินทรีย์ในลำไส้ย่อยสลายโคลีนและแอล-คาร์นิทีนจากเนื้อแดง ไข่ นม เนย แล้วตับเปลี่ยนเป็น TMAO ซึ่งเพิ่มการสะสมคอเลสเตอรอลในผนังหลอดเลือด นำไปสู่หลอดเลือดหัวใจตีบ หัวใจวาย และอัมพาต
             </p>
-            <p>
-                The proposed system is designed to enhance data accessibility and interpretability for policymakers and relevant stakeholders, thereby supporting informed decision-making in drought management, water resource planning, and disaster mitigation. Ultimately, this research contributes to the development of an efficient, accurate, and sustainable spatial information platform for environmental monitoring and disaster risk management in Northeastern Thailand.
-            </p>
+            <div class="tmao-flow">
+                <div><i class="fas fa-drumstick-bite"></i><span>โคลีนและแอล-คาร์นิทีน<br>จากเนื้อแดง ไข่ นม เนย</span></div>
+                <i class="fas fa-arrow-right flow-arrow"></i>
+                <div><i class="fas fa-bacteria"></i><span>จุลินทรีย์ในลำไส้ย่อยเป็น TMA<br>แล้วตับเปลี่ยนเป็น TMAO</span></div>
+                <i class="fas fa-arrow-right flow-arrow"></i>
+                <div><i class="fas fa-heart-broken"></i><span>TMAO สะสมคอเลสเตอรอลในหลอดเลือด<br>เสี่ยงหัวใจวาย อัมพาต และเสียชีวิต</span></div>
+            </div>
+            <h3 class="box-title"><i class="fas fa-bullseye"></i> วัตถุประสงค์</h3>
+            <ol class="objectives">
+                <li>พัฒนาโมเดลพยากรณ์ความเสี่ยงการเสียชีวิตจากโรคหัวใจและหลอดเลือดภายใน 10 ปี โดยใช้ TMAO ร่วมกับปัจจัยเสี่ยงทางคลินิก</li>
+                <li>พัฒนาเว็บแอปพลิเคชันที่ประมวลผลข้อมูลผู้ป่วยแบบเรียลไทม์ และแสดงผลความเสี่ยงเชิงปริมาณ</li>
+                <li>พัฒนา AI Chatbot ที่เชื่อมโยงกับผลความเสี่ยง เพื่อให้คำแนะนำด้านโภชนาการ การออกกำลังกาย และพฤติกรรมสุขภาพเฉพาะบุคคล</li>
+            </ol>
         </div>
     </section>
 
-
-    <section id="variables" class="bg-light">
+    <section id="highlights" class="bg-light">
         <div class="container">
             <div class="section-header">
-                <h2>Key Environmental Indices</h2>
+                <h2>จุดเด่นของผลงาน</h2>
                 <div class="divider"></div>
-                <p style="max-width: 700px; margin: 0 auto; color: #546e7a;">
-                    Our system monitors five critical remote sensing indices to analyze drought patterns and vegetation health comprehensively.
-                </p>
             </div>
-            
+
             <div class="variable-grid">
                 <div class="var-card">
-                    <div class="icon-box green">
-                        <i class="fas fa-leaf"></i>
-                    </div>
-                    <h3>NDVI</h3>
-                    <h4>Normalized Difference Vegetation Index</h4>
-                    <p>Quantifies vegetation health and density by measuring the difference between near-infrared (which vegetation strongly reflects) and red light (which vegetation absorbs).</p>
+                    <div class="icon-box red"><i class="fas fa-vial"></i></div>
+                    <h3>ตัวบ่งชี้ชีวภาพใหม่</h3>
+                    <h4>Novel Biomarker</h4>
+                    <p>ใช้ค่า TMAO ในเลือดร่วมกับปัจจัยเสี่ยงทางคลินิก ซึ่งเครื่องมือเดิมไม่มี</p>
                 </div>
-
                 <div class="var-card">
-                    <div class="icon-box red">
-                        <i class="fas fa-temperature-high"></i>
-                    </div>
-                    <h3>LST</h3>
-                    <h4>Land Surface Temperature</h4>
-                    <p>Measures the temperature of the Earth's skin. High LST often correlates with drought conditions and water stress in vegetation.</p>
+                    <div class="icon-box orange"><i class="fas fa-user-md"></i></div>
+                    <h3>มุ่งกลุ่มเสี่ยงปานกลาง</h3>
+                    <h4>Intermediate-Risk Focus</h4>
+                    <p>แยกระดับความเสี่ยงผู้ป่วยที่มี Thai CV Risk Score ร้อยละ 10–20 ได้ชัดขึ้น</p>
                 </div>
-
                 <div class="var-card">
-                    <div class="icon-box brown">
-                        <i class="fas fa-tint-slash"></i>
-                    </div>
-                    <h3>Soil Moisture</h3>
-                    <h4>Spatially Aggregated Moisture</h4>
-                    <p>Estimates the water content in the soil, a direct indicator of agricultural drought and essential for crop growth monitoring.</p>
+                    <div class="icon-box blue"><i class="fas fa-database"></i></div>
+                    <h3>ข้อมูลคนไทยระยะยาว</h3>
+                    <h4>EGAT Study Cohort</h4>
+                    <p>พัฒนาจาก EGAT Study ตรวจสุขภาพปี 2550–2552 ติดตามผลถึงปี 2562 รวม 713 ราย</p>
                 </div>
-
                 <div class="var-card">
-                    <div class="icon-box blue">
-                        <i class="fas fa-cloud-rain"></i>
-                    </div>
-                    <h3>Rainfall</h3>
-                    <h4>Precipitation Data</h4>
-                    <p>Tracks precipitation levels to identify meteorological drought and assess water supply for the region.</p>
-                </div>
-
-                <div class="var-card">
-                    <div class="icon-box orange">
-                        <i class="fas fa-fire"></i>
-                    </div>
-                    <h3>Fire Count</h3>
-                    <h4>Hotspot Detection</h4>
-                    <p>Monitors active fires and thermal anomalies, which are often indicators of extreme dryness and agricultural burning.</p>
+                    <div class="icon-box green"><i class="fas fa-robot"></i></div>
+                    <h3>AI ตอบพร้อมหลักฐาน</h3>
+                    <h4>RAG Research Assistant</h4>
+                    <p>ค้นงานวิจัยจาก PubMed Central มาตอบ พร้อมแหล่งอ้างอิงที่ตรวจสอบได้</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <section id="how-it-works" class="container">
+        <div class="section-header">
+            <h2>จากข้อมูลผู้ป่วยสู่ผลการประเมิน</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="pipeline">
+            <div class="pipe-step">
+                <h3>ข้อมูลนำเข้า 8 ค่า</h3>
+                <div class="chips">
+                    <span>อายุ</span><span>เพศ</span><span>การสูบบุหรี่</span><span>โรคเบาหวาน</span>
+                    <span>ความดันโลหิตตัวบน</span><span>รอบเอว</span><span>ส่วนสูง</span><span class="chip-hl">TMAO ในเลือด</span>
+                </div>
+            </div>
+            <i class="fas fa-arrow-right flow-arrow"></i>
+            <div class="pipe-step">
+                <h3>โมเดล Machine Learning</h3>
+                <i class="fas fa-brain pipe-icon"></i>
+            </div>
+            <i class="fas fa-arrow-right flow-arrow"></i>
+            <div class="pipe-step">
+                <h3>ผลการประเมิน</h3>
+                <p>ร้อยละความเสี่ยงการเสียชีวิตภายใน 10 ปี พร้อมระดับความเสี่ยง (ต่ำ/กลาง/สูง)</p>
+            </div>
+        </div>
+        <div class="chatbot-row">
+            <span class="chatbot-label"><i class="fas fa-comments"></i> คำแนะนำจาก AI Chatbot</span>
+            <div class="chips">
+                <span>งานวิจัยที่เกี่ยวข้อง</span><span>โภชนาการ</span><span>การออกกำลังกาย</span><span>พฤติกรรมสุขภาพ</span>
+            </div>
+        </div>
+    </section>
 
     <section id="workflow" class="bg-light">
         <div class="container">
@@ -137,90 +176,170 @@
                 <div class="divider"></div>
             </div>
 
-            <div style="display: flex; flex-direction: column; gap: 30px;">
+            <div class="workflow-stack">
                 <div class="workflow-container">
-                    <img src="Dashboard.png" alt="Multi-Variable Dashboard" width="100%">
-                    <p class="caption">Figure 1: Integrated Analysis Dashboard — simultaneous multi-variable monitoring and comparison.</p>
+                    <img src="assets/workflow-ml.jpg" alt="Workflow Machine Learning" loading="lazy">
+                    <p class="caption">ภาพที่ 1: การพัฒนาโมเดล (เก็บข้อมูล ทำความสะอาดข้อมูล ฝึกสอนโมเดล ประเมินผล และเลือกโมเดลที่ดีที่สุด) และการใช้งานจริงเมื่อแพทย์กรอกข้อมูล</p>
                 </div>
                 <div class="workflow-container">
-                    <img src="MapExplorer.png" alt="Map Explorer" width="100%">
-                    <p class="caption">Figure 2: Spatial Map Explorer — focused single-variable spatial analysis.</p>
+                    <img src="assets/workflow-chatbot.jpg" alt="Workflow Chatbot" loading="lazy">
+                    <p class="caption">ภาพที่ 2: การทำงานของ AI Chatbot แบบ Retrieval-Augmented Generation (RAG): รับคำถาม คำนวณความเสี่ยง ค้นในฐานงานวิจัยก่อน ค้นออนไลน์เมื่อไม่พบ ดึงบริบท ให้ LLM ตอบ ส่งคำตอบ และบันทึกความจำ</p>
                 </div>
             </div>
 
+            <div class="section-header sub-header">
+                <h3>เทคโนโลยีที่ใช้</h3>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-box"><i class="fab fa-python"></i><span>Python</span></div>
+                <div class="tech-box"><i class="fas fa-cogs"></i><span>scikit-learn</span></div>
+                <div class="tech-box"><i class="fas fa-database"></i><span>PostgreSQL</span></div>
+                <div class="tech-box"><i class="fas fa-bolt"></i><span>Supabase</span></div>
+                <div class="tech-box"><i class="fab fa-google"></i><span>Google OAuth 2.0</span></div>
+                <div class="tech-box"><i class="fas fa-project-diagram"></i><span>n8n</span></div>
+                <div class="tech-box"><i class="fas fa-star"></i><span>Gemini</span></div>
+                <div class="tech-box"><i class="fab fa-html5"></i><span>HTML · CSS · JavaScript</span></div>
+            </div>
+
+            <div class="section-header sub-header">
+                <h3>การทดสอบต้นแบบ</h3>
+            </div>
+            <div class="test-grid">
+                <div class="test-card">
+                    <h4><i class="fas fa-chart-line"></i> โมเดลพยากรณ์ความเสี่ยง</h4>
+                    <p>แบ่งข้อมูล EGAT Study 713 ราย เป็นชุดฝึกสอนร้อยละ 90 และชุดทดสอบร้อยละ 10 ประเมินด้วย Accuracy, Specificity และ ROC-AUC, G-Mean ร่วมกับ Cross-validation</p>
+                </div>
+                <div class="test-card">
+                    <h4><i class="fas fa-robot"></i> AI Chatbot</h4>
+                    <p>ประเมินคุณภาพโดยรวมของคำตอบ ความเหมาะสมของคำตอบกับข้อมูลเฉพาะเจาะจงของผู้ป่วย ความถูกต้องของการระบุแหล่งที่มา (Source Attribution) และเปรียบเทียบประสิทธิภาพระหว่างโมเดลภาษา</p>
+                </div>
+            </div>
         </div>
     </section>
 
-    <section id="resources" class="container">
+    <section id="awards" class="container">
         <div class="section-header">
-            <h2>Resources & Links</h2>
+            <h2>รางวัลและการนำเสนอผลงาน</h2>
             <div class="divider"></div>
         </div>
-        <div class="container text-center">
-            <div class="resource-grid">
-                <a href="project-paper.pdf" class="resource-card" target="_blank">
-                    <i class="far fa-file-pdf"></i>
-                    <h3>Project Paper</h3>
-                    <p>Download Full Report (PDF)</p>
-                </a>
-                <a href="https://geovizion.kku.ac.th" class="resource-card active-card" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-laptop-code"></i>
-                    <h3>Web Application</h3>
-                    <p>Launch GeoVizion Monitor</p>
-                </a>
-            </div>
+        <div class="awards-list">
+
+            <article class="award-feature">
+                <div class="slider" aria-roledescription="carousel" aria-label="รูปภาพ NSC 2026">
+                    <div class="slides">
+                        <figure class="slide cert">
+                            <canvas class="pdf-cert" data-pdf="assets/cert-nsc-chitlada.pdf" aria-label="เกียรติบัตร NSC 2026 นางสาวจิตรลดา นิมินรัมย์"></canvas>
+                            <a class="pdf-fallback" href="assets/cert-nsc-chitlada.pdf" target="_blank"><i class="far fa-file-pdf"></i> เปิดเกียรติบัตร (PDF)</a>
+                            <figcaption>เกียรติบัตร NSC 2026: นางสาวจิตรลดา นิมินรัมย์</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="assets/award-nsc.jpg" alt="ทีมผู้พัฒนาและอาจารย์ที่ NSC 2026" loading="lazy">
+                            <figcaption>NSC 2026: การแข่งขันพัฒนาโปรแกรมคอมพิวเตอร์แห่งประเทศไทย ครั้งที่ 28</figcaption>
+                        </figure>
+                    </div>
+                    <button class="slide-btn prev" aria-label="รูปก่อนหน้า"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slide-btn next" aria-label="รูปถัดไป"><i class="fas fa-chevron-right"></i></button>
+                    <div class="dots"></div>
+                </div>
+                <div class="award-body">
+                    <span class="award-badge"><i class="fas fa-trophy"></i> รางวัลชมเชย ระดับประเทศ</span>
+                    <h3>NSC 2026 การแข่งขันพัฒนาโปรแกรมคอมพิวเตอร์แห่งประเทศไทย ครั้งที่ 28</h3>
+                    <p>รางวัลชมเชย ระดับประเทศ ประเภทโปรแกรมเพื่อสุขภาพ คนพิการ และผู้สูงอายุ ระดับนิสิตนักศึกษา</p>
+                    <ul class="award-points">
+                        <li><i class="fas fa-check-circle"></i> 24 สิงหาคม 2569</li>
+                        <li><i class="fas fa-check-circle"></i> รหัสโครงการ 28P13I00031</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="award-feature reverse">
+                <div class="slider" aria-roledescription="carousel" aria-label="รูปภาพ KU MedAI Innovation Challenge 2026">
+                    <div class="slides">
+                        <figure class="slide cert">
+                            <img src="assets/cert-ku-chitlada.jpg" alt="เกียรติบัตร KU MedAI 2026 นางสาวจิตรลดา นิมินรัมย์" loading="lazy">
+                            <figcaption>เกียรติบัตร: นางสาวจิตรลดา นิมินรัมย์</figcaption>
+                        </figure>
+                        <figure class="slide cert">
+                            <img src="assets/cert-ku-rungseang.jpg" alt="เกียรติบัตร KU MedAI 2026 นายรุ่งแสง กองสุข" loading="lazy">
+                            <figcaption>เกียรติบัตร: นายรุ่งแสง กองสุข</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <img src="assets/award-ku.jpg" alt="ทีมที่เข้าร่วมนำเสนอผลงาน KU MedAI Innovation Challenge 2026" loading="lazy">
+                            <figcaption>ทีมที่ได้เข้าร่วมนำเสนอผลงาน KU MedAI Innovation Challenge 2026</figcaption>
+                        </figure>
+                    </div>
+                    <button class="slide-btn prev" aria-label="รูปก่อนหน้า"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slide-btn next" aria-label="รูปถัดไป"><i class="fas fa-chevron-right"></i></button>
+                    <div class="dots"></div>
+                </div>
+                <div class="award-body">
+                    <span class="award-badge"><i class="fas fa-medal"></i> รางวัลเข้าร่วมนำเสนอผลงาน</span>
+                    <h3>KU MedAI Innovation Challenge 2026</h3>
+                    <p>“Beyond Boundaries: Advancing Medicine and Public Health through AI Innovation”</p>
+                    <ul class="award-points">
+                        <li><i class="fas fa-check-circle"></i> 1 ใน 10 ทีมที่ได้เข้าร่วมนำเสนอผลงาน</li>
+                        <li><i class="fas fa-check-circle"></i> ณ คณะวิทยาศาสตร์ มหาวิทยาลัยเกษตรศาสตร์</li>
+                        <li><i class="fas fa-check-circle"></i> 7 มีนาคม 2569</li>
+                    </ul>
+                </div>
+            </article>
+
         </div>
     </section>
 
-<section id="team" class="bg-light">
+    <section id="team" class="bg-light">
         <div class="container">
             <div class="section-header">
                 <h2>Project Team</h2>
                 <div class="divider"></div>
             </div>
             <div class="team-grid">
-                
-                <a href="https://github.com/Kanvara001/Geo-Dash.git" target="_blank" rel="noopener noreferrer" class="member-card" style="text-decoration: none; display: block; color: inherit;">
-                    <div class="avatar"><i class="fas fa-user-graduate"></i></div>
-                    <h3>Ms. Kanvara Thawarorit</h3>
+
+                <a href="https://github.com/jangInw007" target="_blank" rel="noopener noreferrer" class="member-card">
+                    <div class="avatar photo"><img src="assets/member1.jpg" alt="นางสาวจิตรลดา นิมินรัมย์" loading="lazy" style="width:360px; left:-64px; top:0;"></div>
+                    <h3>นางสาวจิตรลดา นิมินรัมย์</h3>
+                    <p class="en-name">Miss Chitlada Niminram</p>
                     <p class="role">Developer / Researcher</p>
-                    <p class="id-code">ID: 653020200-1</p>
-                    <p class="major">Major in SIDS</p>
-                    <p style="font-size: 0.75rem; margin-top: 12px; color: var(--secondary); font-weight: 600;">
-                        <i class="fas fa-external-link-alt"></i> View Profile
-                    </p>
+                    <p class="id-code">ID: 663020278-5</p>
+                    <p class="profile-link"><i class="fab fa-github"></i> View GitHub</p>
                 </a>
 
-                <a href="https://github.com/Kanvara001/Geo-Dash.git" target="_blank" rel="noopener noreferrer" class="member-card" style="text-decoration: none; display: block; color: inherit;">
-                    <div class="avatar"><i class="fas fa-user-graduate"></i></div>
-                    <h3>Mr. Kanoknat Kruanet</h3>
+                <a href="https://github.com/znumunz" target="_blank" rel="noopener noreferrer" class="member-card">
+                    <div class="avatar photo"><img src="assets/member2.jpg" alt="นายรุ่งแสง กองสุข" loading="lazy" style="width:360px; left:-78px; top:0;"></div>
+                    <h3>นายรุ่งแสง กองสุข</h3>
+                    <p class="en-name">Mr. Rungseang Kongsuk</p>
                     <p class="role">Developer / Researcher</p>
-                    <p class="id-code">ID: 653020599-4</p>
-                    <p class="major">Major in SIDS</p>
-                    <p style="font-size: 0.75rem; margin-top: 12px; color: var(--secondary); font-weight: 600;">
-                        <i class="fas fa-external-link-alt"></i> View Profile
-                    </p>
+                    <p class="id-code">ID: 663020292-1</p>
+                    <p class="profile-link"><i class="fab fa-github"></i> View GitHub</p>
                 </a>
 
-                <a href="https://scholar.google.com/citations?hl=th&user=_WZ5XZoAAAAJ" target="_blank" rel="noopener noreferrer" class="member-card" style="text-decoration: none; display: block; color: inherit;">
-                    <div class="avatar"><i class="fas fa-chalkboard-teacher"></i></div>
-                    <h3>Dr. Pitchaya Wiratchotisatian</h3>
-                    <p class="role">Project Advisor</p>
-                    <p class="uni">Statistics and Data Science</p>
-                    <p style="font-size: 0.8rem; margin-top: 12px; color: var(--secondary); font-weight: 600;">
-                        <i class="fas fa-external-link-alt"></i> View Google Scholar
-                    </p>
+                <a href="https://vi-lab-th.github.io/" target="_blank" rel="noopener noreferrer" class="member-card advisor">
+                    <div class="avatar photo"><img src="assets/advisor.jpg" alt="รศ. ดร.ธนพงศ์ อินทระ" loading="lazy" style="width:280px; left:-53px; top:-41px;"></div>
+                    <h3>รศ. ดร.ธนพงศ์ อินทระ</h3>
+                    <p class="en-name">Assoc. Prof. Dr. Thanapong Intharah</p>
+                    <p class="role">อาจารย์ที่ปรึกษาหลัก</p>
+                    <p class="uni">สาขาวิชาสถิติ คณะวิทยาศาสตร์</p>
+                    <p class="profile-link"><i class="fas fa-external-link-alt"></i> Visual Intelligence Lab</p>
                 </a>
+
+                <div class="member-card advisor">
+                    <div class="avatar photo"><img src="assets/doctor.jpg" alt="รศ. นพ.วิชัย เส้นทอง" loading="lazy" style="width:200px; left:0; top:0;"></div>
+                    <h3>รศ. นพ.วิชัย เส้นทอง</h3>
+                    <p class="en-name">Assoc. Prof. Vichai Senthong, MD</p>
+                    <p class="role">อาจารย์ที่ปรึกษาร่วม</p>
+                    <p class="uni">คณะแพทยศาสตร์</p>
+                </div>
 
             </div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2025 GeoVizion Monitor. All Rights Reserved.</p>
-        <p>College of Computing, Khon Kaen University</p>
+        <p>&copy; 2026 CardiovasHora. All Rights Reserved.</p>
+        <p>สาขาวิชาสถิติ คณะวิทยาศาสตร์ มหาวิทยาลัยขอนแก่น</p>
     </footer>
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
