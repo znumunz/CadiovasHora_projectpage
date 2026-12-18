@@ -6,12 +6,13 @@
     <title>CardiovasHora - AI Platform for 10-Year Cardiovascular Death Risk Prediction</title>
     <meta name="description" content="แพลตฟอร์มปัญญาประดิษฐ์พยากรณ์ความเสี่ยงการเสียชีวิตจากโรคหัวใจและหลอดเลือดภายใน 10 ปี ด้วยสาร Trimethylamine-N oxide (TMAO) ในเลือด (คาดิโอวาส โหรา)">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
     <nav>
+        <div class="scroll-progress" aria-hidden="true"></div>
         <div class="logo">
             <i class="fas fa-heartbeat"></i> CardiovasHora
         </div>
@@ -20,7 +21,9 @@
             <li><a href="#introduction">Introduction</a></li>
             <li><a href="#highlights">Highlights</a></li>
             <li><a href="#workflow">Workflow</a></li>
+            <li><a href="#resources">Resources</a></li>
             <li><a href="#awards">Awards</a></li>
+            <li><a href="#video">Video</a></li>
             <li><a href="#team">Team</a></li>
             <li><a href="project-paper.pdf" class="btn-nav" target="_blank">Project Paper</a></li>
         </ul>
@@ -178,11 +181,11 @@
 
             <div class="workflow-stack">
                 <div class="workflow-container">
-                    <img src="assets/workflow-ml.jpg" alt="Workflow Machine Learning" loading="lazy">
+                    <img src="assets/workflow-ml.jpg" alt="Workflow Machine Learning" width="2000" height="1414" loading="lazy">
                     <p class="caption">ภาพที่ 1: การพัฒนาโมเดล (เก็บข้อมูล ทำความสะอาดข้อมูล ฝึกสอนโมเดล ประเมินผล และเลือกโมเดลที่ดีที่สุด) และการใช้งานจริงเมื่อแพทย์กรอกข้อมูล</p>
                 </div>
                 <div class="workflow-container">
-                    <img src="assets/workflow-chatbot.jpg" alt="Workflow Chatbot" loading="lazy">
+                    <img src="assets/workflow-chatbot.jpg" alt="Workflow Chatbot" width="2000" height="1414" loading="lazy">
                     <p class="caption">ภาพที่ 2: การทำงานของ AI Chatbot แบบ Retrieval-Augmented Generation (RAG): รับคำถาม คำนวณความเสี่ยง ค้นในฐานงานวิจัยก่อน ค้นออนไลน์เมื่อไม่พบ ดึงบริบท ให้ LLM ตอบ ส่งคำตอบ และบันทึกความจำ</p>
                 </div>
             </div>
@@ -191,14 +194,22 @@
                 <h3>เทคโนโลยีที่ใช้</h3>
             </div>
             <div class="tech-grid">
-                <div class="tech-box"><i class="fab fa-python"></i><span>Python</span></div>
-                <div class="tech-box"><i class="fas fa-cogs"></i><span>scikit-learn</span></div>
-                <div class="tech-box"><i class="fas fa-database"></i><span>PostgreSQL</span></div>
-                <div class="tech-box"><i class="fas fa-bolt"></i><span>Supabase</span></div>
-                <div class="tech-box"><i class="fab fa-google"></i><span>Google OAuth 2.0</span></div>
-                <div class="tech-box"><i class="fas fa-project-diagram"></i><span>n8n</span></div>
-                <div class="tech-box"><i class="fas fa-star"></i><span>Gemini</span></div>
-                <div class="tech-box"><i class="fab fa-html5"></i><span>HTML · CSS · JavaScript</span></div>
+                <!-- โลโก้จริงจาก CDN: devicon (หลายสี) และ LobeHub icons (Gemini แบบไล่สี) -->
+                <div class="tech-box"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python logo" loading="lazy"><span>Python</span></div>
+                <div class="tech-box"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn logo" loading="lazy"><span>scikit-learn</span></div>
+                <div class="tech-box"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL logo" loading="lazy"><span>PostgreSQL</span></div>
+                <div class="tech-box"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/supabase/supabase-original.svg" alt="Supabase logo" loading="lazy"><span>Supabase</span></div>
+                <div class="tech-box"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/google/google-original.svg" alt="Google logo" loading="lazy"><span>Google OAuth 2.0</span></div>
+                <div class="tech-box"><img class="tech-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" alt="n8n logo" loading="lazy"><span>n8n</span></div>
+                <div class="tech-box"><img class="tech-logo" src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg" alt="Gemini logo" loading="lazy"><span>Gemini</span></div>
+                <div class="tech-box">
+                    <div class="tech-logos">
+                        <img class="tech-logo sm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" alt="HTML5 logo" loading="lazy">
+                        <img class="tech-logo sm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" alt="CSS3 logo" loading="lazy">
+                        <img class="tech-logo sm" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript logo" loading="lazy">
+                    </div>
+                    <span>HTML · CSS · JavaScript</span>
+                </div>
             </div>
 
             <div class="section-header sub-header">
@@ -217,73 +228,133 @@
         </div>
     </section>
 
-    <section id="awards" class="container">
-        <div class="section-header">
-            <h2>รางวัลและการนำเสนอผลงาน</h2>
-            <div class="divider"></div>
+    <section id="resources">
+        <div class="container">
+            <div class="section-header">
+                <h2>Project Resources</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="link-grid">
+
+                <a href="https://website-tmao-ai.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-card">
+                    <div class="icon-box red"><i class="fas fa-laptop-medical"></i></div>
+                    <h3>CardiovasHora Web App</h3>
+                    <h4>Live Demo</h4>
+                    <p>ทดลองใช้งานแพลตฟอร์มประเมินความเสี่ยงการเสียชีวิตจากโรคหัวใจและหลอดเลือด พร้อม AI Chatbot</p>
+                    <span class="link-go">เปิดเว็บแอป <i class="fas fa-arrow-right"></i></span>
+                </a>
+
+                <a href="https://github.com/znumunz/website_tmao" target="_blank" rel="noopener noreferrer" class="link-card">
+                    <div class="icon-box blue"><i class="fab fa-github"></i></div>
+                    <h3>Web App Source Code</h3>
+                    <h4>GitHub</h4>
+                    <p>ซอร์สโค้ดของเว็บแอปพลิเคชัน CardiovasHora</p>
+                    <span class="link-go">ดูบน GitHub <i class="fas fa-arrow-right"></i></span>
+                </a>
+
+                <a href="https://github.com/znumunz/CardiovasHora" target="_blank" rel="noopener noreferrer" class="link-card">
+                    <div class="icon-box green"><i class="fas fa-brain"></i></div>
+                    <h3>Model Training</h3>
+                    <h4>GitHub · Machine Learning</h4>
+                    <p>โค้ดการพัฒนาและฝึกสอนโมเดล Machine Learning สำหรับพยากรณ์ความเสี่ยง</p>
+                    <span class="link-go">ดูบน GitHub <i class="fas fa-arrow-right"></i></span>
+                </a>
+
+            </div>
         </div>
-        <div class="awards-list">
+    </section>
 
-            <article class="award-feature">
-                <div class="slider" aria-roledescription="carousel" aria-label="รูปภาพ NSC 2026">
-                    <div class="slides">
-                        <figure class="slide cert">
-                            <canvas class="pdf-cert" data-pdf="assets/cert-nsc-chitlada.pdf" aria-label="เกียรติบัตร NSC 2026 นางสาวจิตรลดา นิมินรัมย์"></canvas>
-                            <a class="pdf-fallback" href="assets/cert-nsc-chitlada.pdf" target="_blank"><i class="far fa-file-pdf"></i> เปิดเกียรติบัตร (PDF)</a>
-                            <figcaption>เกียรติบัตร NSC 2026: นางสาวจิตรลดา นิมินรัมย์</figcaption>
-                        </figure>
-                        <figure class="slide">
-                            <img src="assets/award-nsc.jpg" alt="ทีมผู้พัฒนาและอาจารย์ที่ NSC 2026" loading="lazy">
-                            <figcaption>NSC 2026: การแข่งขันพัฒนาโปรแกรมคอมพิวเตอร์แห่งประเทศไทย ครั้งที่ 28</figcaption>
-                        </figure>
+    <section id="awards" class="bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>รางวัลและการนำเสนอผลงาน</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="awards-list">
+
+                <article class="award-feature">
+                    <div class="slider" aria-roledescription="carousel" aria-label="รูปภาพ NSC 2026">
+                        <div class="slides">
+                            <figure class="slide cert">
+                                <canvas class="pdf-cert" data-pdf="assets/cert-nsc-chitlada.pdf" aria-label="เกียรติบัตร NSC 2026 นางสาวจิตรลดา นิมินรัมย์"></canvas>
+                                <a class="pdf-fallback" href="assets/cert-nsc-chitlada.pdf" target="_blank"><i class="far fa-file-pdf"></i> เปิดเกียรติบัตร (PDF)</a>
+                                <figcaption>เกียรติบัตร NSC 2026: นางสาวจิตรลดา นิมินรัมย์</figcaption>
+                            </figure>
+                            <figure class="slide">
+                                <img src="assets/award-nsc.jpg" alt="ทีมผู้พัฒนาและอาจารย์ที่ NSC 2026" loading="lazy">
+                                <figcaption>NSC 2026: การแข่งขันพัฒนาโปรแกรมคอมพิวเตอร์แห่งประเทศไทย ครั้งที่ 28</figcaption>
+                            </figure>
+                            <figure class="slide cert">
+                                <canvas class="pdf-cert" data-pdf="assets/info-nsc.pdf" aria-label="Infographic โครงการ NSC 2026"></canvas>
+                                <a class="pdf-fallback" href="assets/info-nsc.pdf" target="_blank"><i class="far fa-file-pdf"></i> เปิด Infographic (PDF)</a>
+                                <figcaption>Infographic โครงการ NSC 2026</figcaption>
+                            </figure>
+                        </div>
+                        <button class="slide-btn prev" aria-label="รูปก่อนหน้า"><i class="fas fa-chevron-left"></i></button>
+                        <button class="slide-btn next" aria-label="รูปถัดไป"><i class="fas fa-chevron-right"></i></button>
+                        <div class="dots"></div>
                     </div>
-                    <button class="slide-btn prev" aria-label="รูปก่อนหน้า"><i class="fas fa-chevron-left"></i></button>
-                    <button class="slide-btn next" aria-label="รูปถัดไป"><i class="fas fa-chevron-right"></i></button>
-                    <div class="dots"></div>
-                </div>
-                <div class="award-body">
-                    <span class="award-badge"><i class="fas fa-trophy"></i> รางวัลชมเชย ระดับประเทศ</span>
-                    <h3>NSC 2026 การแข่งขันพัฒนาโปรแกรมคอมพิวเตอร์แห่งประเทศไทย ครั้งที่ 28</h3>
-                    <p>รางวัลชมเชย ระดับประเทศ ประเภทโปรแกรมเพื่อสุขภาพ คนพิการ และผู้สูงอายุ ระดับนิสิตนักศึกษา</p>
-                    <ul class="award-points">
-                        <li><i class="fas fa-check-circle"></i> 24 สิงหาคม 2569</li>
-                        <li><i class="fas fa-check-circle"></i> รหัสโครงการ 28P13I00031</li>
-                    </ul>
-                </div>
-            </article>
-
-            <article class="award-feature reverse">
-                <div class="slider" aria-roledescription="carousel" aria-label="รูปภาพ KU MedAI Innovation Challenge 2026">
-                    <div class="slides">
-                        <figure class="slide cert">
-                            <img src="assets/cert-ku-chitlada.jpg" alt="เกียรติบัตร KU MedAI 2026 นางสาวจิตรลดา นิมินรัมย์" loading="lazy">
-                            <figcaption>เกียรติบัตร: นางสาวจิตรลดา นิมินรัมย์</figcaption>
-                        </figure>
-                        <figure class="slide cert">
-                            <img src="assets/cert-ku-rungseang.jpg" alt="เกียรติบัตร KU MedAI 2026 นายรุ่งแสง กองสุข" loading="lazy">
-                            <figcaption>เกียรติบัตร: นายรุ่งแสง กองสุข</figcaption>
-                        </figure>
-                        <figure class="slide">
-                            <img src="assets/award-ku.jpg" alt="ทีมที่เข้าร่วมนำเสนอผลงาน KU MedAI Innovation Challenge 2026" loading="lazy">
-                            <figcaption>ทีมที่ได้เข้าร่วมนำเสนอผลงาน KU MedAI Innovation Challenge 2026</figcaption>
-                        </figure>
+                    <div class="award-body">
+                        <span class="award-badge"><i class="fas fa-trophy"></i> รางวัลชมเชย ระดับประเทศ</span>
+                        <h3>NSC 2026 การแข่งขันพัฒนาโปรแกรมคอมพิวเตอร์แห่งประเทศไทย ครั้งที่ 28</h3>
+                        <p>รางวัลชมเชย ระดับประเทศ ประเภทโปรแกรมเพื่อสุขภาพ คนพิการ และผู้สูงอายุ ระดับนิสิตนักศึกษา</p>
+                        <ul class="award-points">
+                            <li><i class="fas fa-check-circle"></i> 24 สิงหาคม 2569</li>
+                            <li><i class="fas fa-check-circle"></i> รหัสโครงการ 28P13I00031</li>
+                        </ul>
                     </div>
-                    <button class="slide-btn prev" aria-label="รูปก่อนหน้า"><i class="fas fa-chevron-left"></i></button>
-                    <button class="slide-btn next" aria-label="รูปถัดไป"><i class="fas fa-chevron-right"></i></button>
-                    <div class="dots"></div>
-                </div>
-                <div class="award-body">
-                    <span class="award-badge"><i class="fas fa-medal"></i> รางวัลเข้าร่วมนำเสนอผลงาน</span>
-                    <h3>KU MedAI Innovation Challenge 2026</h3>
-                    <p>“Beyond Boundaries: Advancing Medicine and Public Health through AI Innovation”</p>
-                    <ul class="award-points">
-                        <li><i class="fas fa-check-circle"></i> 1 ใน 10 ทีมที่ได้เข้าร่วมนำเสนอผลงาน</li>
-                        <li><i class="fas fa-check-circle"></i> ณ คณะวิทยาศาสตร์ มหาวิทยาลัยเกษตรศาสตร์</li>
-                        <li><i class="fas fa-check-circle"></i> 7 มีนาคม 2569</li>
-                    </ul>
-                </div>
-            </article>
+                </article>
 
+                <article class="award-feature reverse">
+                    <div class="slider" aria-roledescription="carousel" aria-label="รูปภาพ KU MedAI Innovation Challenge 2026">
+                        <div class="slides">
+                            <figure class="slide cert">
+                                <img src="assets/cert-ku-chitlada.jpg" alt="เกียรติบัตร KU MedAI 2026 นางสาวจิตรลดา นิมินรัมย์" loading="lazy">
+                                <figcaption>เกียรติบัตร: นางสาวจิตรลดา นิมินรัมย์</figcaption>
+                            </figure>
+                            <figure class="slide cert">
+                                <img src="assets/cert-ku-rungseang.jpg" alt="เกียรติบัตร KU MedAI 2026 นายรุ่งแสง กองสุข" loading="lazy">
+                                <figcaption>เกียรติบัตร: นายรุ่งแสง กองสุข</figcaption>
+                            </figure>
+                            <figure class="slide">
+                                <img src="assets/award-ku.jpg" alt="ทีมที่เข้าร่วมนำเสนอผลงาน KU MedAI Innovation Challenge 2026" loading="lazy">
+                                <figcaption>ทีมที่ได้เข้าร่วมนำเสนอผลงาน KU MedAI Innovation Challenge 2026</figcaption>
+                            </figure>
+                        </div>
+                        <button class="slide-btn prev" aria-label="รูปก่อนหน้า"><i class="fas fa-chevron-left"></i></button>
+                        <button class="slide-btn next" aria-label="รูปถัดไป"><i class="fas fa-chevron-right"></i></button>
+                        <div class="dots"></div>
+                    </div>
+                    <div class="award-body">
+                        <span class="award-badge"><i class="fas fa-medal"></i> รางวัลเข้าร่วมนำเสนอผลงาน</span>
+                        <h3>KU MedAI Innovation Challenge 2026</h3>
+                        <p>“Beyond Boundaries: Advancing Medicine and Public Health through AI Innovation”</p>
+                        <ul class="award-points">
+                            <li><i class="fas fa-check-circle"></i> 1 ใน 10 ทีมที่ได้เข้าร่วมนำเสนอผลงาน</li>
+                            <li><i class="fas fa-check-circle"></i> ณ คณะวิทยาศาสตร์ มหาวิทยาลัยเกษตรศาสตร์</li>
+                            <li><i class="fas fa-check-circle"></i> 7 มีนาคม 2569</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="video">
+        <div class="container">
+            <div class="section-header">
+                <h2>คลิปนำเสนอโครงงาน</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="video-box">
+                <iframe src="https://www.youtube-nocookie.com/embed/o0US_9zywlE?rel=0"
+                        title="คลิปนำเสนอโครงงาน CardiovasHora"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
         </div>
     </section>
 

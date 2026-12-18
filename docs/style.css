@@ -1,5 +1,5 @@
-/* Import Google Fonts: Inter (English) & Sarabun (Thai) */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Sarabun:wght@300;400&display=swap');
+/* Google Fonts: Inter (อังกฤษ) & Noto Sans Thai (ไทยแบบไม่มีหัว เรียบ ๆ) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700;800&display=swap');
 
 :root {
     --primary: #0d47a1;
@@ -12,8 +12,28 @@
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
+/* กดเมนูแล้วเลื่อนแบบนุ่ม ๆ ไปยังหัวข้อ และเว้นที่ให้ navbar ที่ติดอยู่ด้านบน ไม่ให้บังหัวข้อ */
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+
+/* แถบบอกความคืบหน้าการเลื่อนหน้า: อยู่ใต้ navbar พอดี (เลื่อนตาม navbar ที่ติดด้านบน)
+   ความยาวคุมด้วย script.js */
+.scroll-progress {
+    position: absolute;
+    top: 100%; left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--secondary), var(--primary) 60%, var(--accent));
+    transform: scaleX(0);
+    transform-origin: left center;
+    z-index: 1100;
+    pointer-events: none;
+}
+
 body {
-    font-family: 'Inter', 'Sarabun', sans-serif;
+    font-family: 'Inter', 'Noto Sans Thai', sans-serif;
     line-height: 1.6;
     color: var(--text);
     background-color: #fff;
@@ -49,6 +69,21 @@ nav ul li a {
     transition: 0.3s;
 }
 nav ul li a:hover { color: var(--secondary); }
+
+/* เมนูของหัวข้อที่กำลังอ่านอยู่ (script.js ใส่ class active ให้ตอนเลื่อน) */
+nav ul li a:not(.btn-nav) { position: relative; padding: 6px 0; }
+nav ul li a:not(.btn-nav)::after {
+    content: '';
+    position: absolute;
+    left: 0; right: 0; bottom: -2px;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+nav ul li a.active { color: var(--primary); font-weight: 700; }
+nav ul li a.active::after { transform: scaleX(1); }
 
 .btn-nav {
     background: var(--primary);
@@ -96,7 +131,7 @@ header {
     font-size: 0.9rem;
     color: #b0bec5;
     margin-bottom: 30px;
-    font-family: 'Sarabun', sans-serif;
+    font-family: 'Noto Sans Thai', sans-serif;
 }
 
 .tag { 
@@ -321,7 +356,7 @@ a.member-card {
 
 /* ===== CardiovasHora additions ===== */
 .header-content h1 {
-    font-family: 'Sarabun', 'Inter', sans-serif;
+    font-family: 'Noto Sans Thai', 'Inter', sans-serif;
     font-size: clamp(1.6rem, 2.3vw, 2.9rem);
     line-height: 1.4;
     color: var(--primary);
@@ -355,6 +390,44 @@ a.member-card {
 .stat-num small { font-size: 1rem; font-weight: 600; opacity: 0.85; }
 .stat-label { display: block; margin-top: 8px; font-size: 0.95rem; color: #e3f2fd; }
 .stat-label em { font-size: 0.8rem; opacity: 0.75; }
+
+/* Project Resources: การ์ดลิงก์ไปเว็บแอป / source code / model training */
+.link-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.link-card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 30px 26px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    border-bottom: 3px solid transparent;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+.link-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    border-bottom-color: var(--secondary);
+}
+.link-card h3 { font-size: 1.25rem; font-weight: 800; color: var(--dark); margin-bottom: 5px; }
+.link-card h4 {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+}
+.link-card p { font-size: 0.95rem; color: #546e7a; line-height: 1.6; flex: 1; }
+.link-go { margin-top: 18px; font-size: 0.9rem; font-weight: 700; color: var(--primary); }
+.link-go i { margin-left: 6px; transition: transform 0.3s ease; }
+.link-card:hover .link-go { color: var(--accent); }
+.link-card:hover .link-go i { transform: translateX(5px); }
 
 /* Introduction box */
 .box-title { color: var(--primary); font-size: 1.2rem; margin: 30px 0 12px; }
@@ -443,6 +516,10 @@ a.member-card {
 }
 .tech-box:hover { transform: translateY(-5px); border-bottom-color: var(--accent); }
 .tech-box i { font-size: 2rem; color: var(--secondary); }
+.tech-logo { height: 52px; width: auto; transition: transform 0.3s ease; }
+.tech-logo.sm { height: 40px; }
+.tech-logos { display: flex; gap: 10px; align-items: center; }
+.tech-box:hover .tech-logo { transform: scale(1.12); }
 .test-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -571,6 +648,38 @@ a.member-card {
 .profile-link { margin-top: 12px; font-size: 0.8rem; font-weight: 600; color: var(--secondary); }
 a.member-card:hover .profile-link { color: var(--accent); }
 
+/* ===== หัวข้อใหญ่กว่าเนื้อหาให้ชัดเจน ===== */
+.section-header h2 { font-size: clamp(2.1rem, 2.8vw, 2.7rem); letter-spacing: -0.3px; }
+.sub-header h3 { font-size: 1.75rem; }
+.box-title { font-size: 1.5rem; }
+.variable-grid .var-card h3, .link-card h3 { font-size: 1.4rem; }
+.pipe-step h3 { font-size: 1.3rem; }
+.test-card h4 { font-size: 1.3rem; }
+.award-body h3 { font-size: 1.4rem; }
+.member-card h3 { font-size: 1.25rem; }
+
+/* ===== เอาเมาส์ชี้การ์ดไหน การ์ดนั้นยกขึ้นเท่ากันทุกอัน ===== */
+.var-card, .link-card, .tech-box, .member-card, .test-card, .pipe-step, .workflow-container, .award-feature, .video-box {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+.var-card:hover, .link-card:hover, .tech-box:hover, .member-card:hover, .member-card.advisor:hover,
+.test-card:hover, .pipe-step:hover, .workflow-container:hover, .award-feature:hover, .video-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+/* ===== คลิปวิดีโอ (YouTube) สัดส่วน 16:9 ===== */
+.video-box {
+    max-width: 960px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.video-box iframe { width: 100%; height: 100%; border: 0; display: block; }
+
 /* Responsive */
 @media (max-width: 1100px) {
     .variable-grid { grid-template-columns: repeat(2, 1fr); }
@@ -591,6 +700,7 @@ a.member-card:hover .profile-link { color: var(--accent); }
     .header-content .tag { font-size: 0.7rem; padding: 5px 10px; margin-bottom: 14px; }
     .header-content .btn { font-size: 0.9rem; padding: 12px 24px; margin: 6px 8px 6px 0; }
     .tech-grid { grid-template-columns: repeat(2, 1fr); }
+    .link-grid { grid-template-columns: 1fr; }
     .header-content h1 { font-size: 1.5rem; }
     .slide { height: 380px; }
     .award-body { padding: 28px; }
