@@ -248,6 +248,9 @@ section { padding: 5rem 10%; }
 .id-code, .major, .uni { font-size: 0.85rem; color: #78909c; }
 
 footer { background: #1a2226; color: #78909c; text-align: center; padding: 40px; font-size: 0.85rem; }
+footer .fork-note { margin-top: 10px; }
+footer .fork-note a { color: #b0bec5; text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s; }
+footer .fork-note a:hover { color: #fff; }
 
 /* Variables Section */
 /* จุดเด่นของผลงาน: 4 กล่องแถวเดียว */
